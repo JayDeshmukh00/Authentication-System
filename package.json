@@ -1,0 +1,14 @@
+{
+  "name": "mern-auth-week5",
+  "version": "1.0.0",
+  "description": "Week 5 MERN – run both servers with one command",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
